@@ -1,3 +1,6 @@
+---
+description: "Checklist of this workflow's compliance with the Alfred Gallery submission requirements and style guide, including code signing and notarization status, the one-time release secret setup, and what is out of scope."
+---
 # Alfred Gallery Readiness
 
 Tracks this Workflow's compliance with the

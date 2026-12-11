@@ -1,3 +1,6 @@
+---
+description: "Prompt templates for a read-only local LLM to draft updates to docs/architecture.md and docs/file-map.md, to be verified against real files by the primary AI before saving."
+---
 # Maintenance Prompts
 
 Prompts for a local LLM (read-only) to draft updates to `docs/` files. The

@@ -1,3 +1,6 @@
+---
+description: "How the pinned, checksum-verified go-clean-invisible-text CLI binary is embedded, verified at packaging and runtime, and updated, including the weekly update-check workflow."
+---
 # CLI Dependency Policy
 
 The Workflow embeds released macOS binaries from go-clean-invisible-text.

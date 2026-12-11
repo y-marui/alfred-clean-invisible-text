@@ -1,3 +1,6 @@
+---
+description: "AI entry point for the clean-invisible-text Alfred workflow: reading order of docs, project overview, directory roles, charter and subtree rules, project-specific rules, and prohibited actions."
+---
 ## Reference Order
 
 AI reads the following in order at the start of a task:

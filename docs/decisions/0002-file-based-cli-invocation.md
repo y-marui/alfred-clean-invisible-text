@@ -1,3 +1,6 @@
+---
+description: "ADR 0002: invoke the CLI's check, explain, and fix against a private single-use temporary file because those subcommands do not read standard input."
+---
 # ADR 0002: Invoke `check`/`explain`/`fix` against a temporary file
 
 ## Status

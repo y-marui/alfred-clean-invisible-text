@@ -1,3 +1,6 @@
+---
+description: "File-level map of the Go packages, scripts, and workflow bundle with each file's role and key dependencies; update it when files are added or their roles change."
+---
 # File Map
 
 _Last updated: 2026-09-03_
