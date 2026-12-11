@@ -1,3 +1,6 @@
+---
+description: "ADR 0001: keep the cross-platform CLI and this Alfred frontend in separate repositories, with the workflow pinning and verifying a released CLI binary."
+---
 # ADR 0001: Keep the CLI and Alfred Workflow separate
 
 ## Status

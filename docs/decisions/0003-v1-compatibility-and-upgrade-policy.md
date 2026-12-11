@@ -1,3 +1,6 @@
+---
+description: "ADR 0003: minimum Alfred and macOS versions for v1.0 and the CLI upgrade policy (pinned binary, updated only by installing a newer workflow release)."
+---
 # ADR 0003: v1.0 compatibility and CLI upgrade policy
 
 ## Status

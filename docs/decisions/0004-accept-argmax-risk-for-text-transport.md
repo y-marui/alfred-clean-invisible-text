@@ -1,3 +1,6 @@
+---
+description: "ADR 0004: accept the ARG_MAX risk of Alfred passing selected or clipboard text as an argument or environment variable instead of adding a temp-file transport."
+---
 # ADR 0004: Accept the ARG_MAX risk in Alfred's text transport
 
 ## Status

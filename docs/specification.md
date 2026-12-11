@@ -1,3 +1,6 @@
+---
+description: "Normative specification of the Workflow's behavior: entry points, the Check, Reveal, Clean, and Copy report actions, result states, privacy, failure behavior, accessibility, and architecture support."
+---
 # Alfred Workflow Specification
 
 ## Scope

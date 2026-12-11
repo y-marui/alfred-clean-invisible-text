@@ -1,3 +1,6 @@
+---
+description: "Why this workflow exposes no Configuration Builder (userconfigurationconfig) settings today, and what to update if a user-adjustable setting is ever added."
+---
 # Configuration Builder
 
 Alfred's Workflow Configuration Sheet (`userconfigurationconfig` in
