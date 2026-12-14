@@ -1,5 +1,5 @@
 ---
-description: "Prompt templates for a read-only local LLM to draft updates to docs/architecture.md and docs/file-map.md, to be verified against real files by the primary AI before saving."
+description: "Prompt templates for a read-only local LLM to draft updates to docs/architecture.md, to be verified against real files by the primary AI before saving."
 ---
 # Maintenance Prompts
 
@@ -33,24 +33,5 @@ Steps:
 | Library / Module | Purpose |
 |---|---|
 
-Note: keep Overview to 3 lines max. Don't list file-level detail (that's
-file-map.md's job). List only key dependencies, not every one.
-```
-
-## Update docs/file-map.md
-
-```
-For the files touched in this session, propose additions to docs/file-map.md
-following this format:
-
-# File Map
-
-_Last updated: YYYY-MM-DD_
-
-## [Module / Feature Name]
-| File | Role | Key Dependencies |
-|---|---|---|
-
-Note: don't try to cover every file — only ones actually read or edited this
-session. Don't list unexplored files. Update the "Last updated" date.
+Note: keep Overview to 3 lines max. Don't list file-level detail. List only key dependencies, not every one.
 ```

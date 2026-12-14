@@ -41,8 +41,7 @@ notarised.
 
 ## Project Layout
 
-See [docs/architecture.md](docs/architecture.md) for directory structure and
-[docs/file-map.md](docs/file-map.md) for file-level dependencies.
+See [docs/architecture.md](docs/architecture.md) for directory structure.
 
 ## Conventions
 
@@ -107,8 +106,8 @@ fully wired in `workflow/info.plist` and load with no manual setup — see
 [docs/alfred-workflow-notes/workflow-object-schema.md](docs/alfred-workflow-notes/workflow-object-schema.md) for how
 the Universal Action Trigger object's plist form was reverse-engineered.
 Both have been verified working, including via Alfred's own Workflow
-debugger, on Apple Silicon (see [docs/file-map.md](docs/file-map.md) for
-exactly what was checked). Running on real Intel hardware remains
+debugger, on Apple Silicon (a real pinned-CLI `check` run finding actual
+findings, through both entry points). Running on real Intel hardware remains
 optional/best-effort, not a blocker — Intel Macs are increasingly rare,
 and the universal binary is already verified via `lipo` at build time.
 
