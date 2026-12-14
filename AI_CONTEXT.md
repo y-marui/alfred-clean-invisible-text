@@ -17,7 +17,6 @@ Read as needed (any order):
 - `docs/decisions/` (ADRs — architecture decisions and their rationale)
 - `docs/architecture.md` (module/component structure)
 - `docs/alfred-workflow-notes/workflow-object-schema.md` (reverse-engineered `info.plist` object schema — Alfred doesn't document this; read before touching `workflow/info.plist`)
-- `docs/file-map.md` (file-level dependencies; explore and append if stale or missing)
 - `docs/ui-design.md` (not applicable — Alfred's native Script Filter/Universal Action UI is used as-is; see `docs/specification.md` Accessibility and keyboard flow)
 
 ## Project Overview
